@@ -1,0 +1,12 @@
+.card {
+  height: 170px;
+  width: 210px;
+  padding: 16px;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background-color:#ADD8E6;
+}
+
+.card h2 {
+  margin-bottom: 10px;
+}
